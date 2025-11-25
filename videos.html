@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Videos</title>
+    <style>
+        /* CSS Styles */
+        body { font-family: sans-serif; margin: 0; background: #f4f4f4; }
+        header { background: #333; color: white; padding: 20px; text-align: center; }
+        nav { background: #444; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; }
+        nav a:hover { background: #555; }
+        .container { max-width: 800px; margin: 20px auto; background: white; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        footer { background: #333; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+        
+        /* Video Specific Style */
+        video { width: 100%; border: 1px solid #ccc; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Video Gallery</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="videos.html">Videos</a>
+    <a href="documents.html">Notes & PDFs</a>
+</nav>
+
+<div class="container">
+    <h2>My Uploads</h2>
+
+    <h3>1. Introduction Video</h3>
+    <video controls>
+        <source src="myvideo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h3>2. Tutorial Part 1</h3>
+    <video controls>
+        <source src="tutorial.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<footer>
+    <p>&copy; 2024 My Website</p>
+</footer>
+
+</body>
+</html>
